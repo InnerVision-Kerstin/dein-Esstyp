@@ -993,16 +993,16 @@ IV_PLAN.SOFORT = {
         "Gesellschaft beim Essen tut dir gut, auch wenn du nicht redest.",
         "Ein bisschen Trubel ist kein Stress für dich, sondern Verdauungshilfe."],
    weg:"Allein am Küchentisch, totenstill, Tag für Tag."},
- "L5": {satz:"Still essen. Dein Körper verdaut über das Ohr mit.",
-   tun:["Beim Essen leise oder gar keine Musik.",
-        "Kein Streitgespräch bei Tisch. Dein Magen macht sonst zu.",
-        "Wenn es laut ist, iss später. Lieber verschieben als dagegen essen."],
-   weg:"Laute Lokale, Radio nebenbei, Diskussionen beim Abendessen."},
- "R5": {satz:"Dein Körper mag Geräusche und Gespräche beim Essen.",
+ "L5": {satz:"Dein Körper mag Geräusche und Gespräche beim Essen.",
    tun:["In Gesellschaft essen, gern mit Gespräch dabei.",
         "Musik beim Kochen und Essen darf sein.",
         "Allein und still essen macht dich unzufrieden, auch wenn das Essen gut war."],
    weg:"Das Alleinessen zur Regel machen."},
+ "R5": {satz:"Still essen. Dein Körper verdaut über das Ohr mit.",
+   tun:["Beim Essen leise oder gar keine Musik.",
+        "Kein Streitgespräch bei Tisch. Dein Magen macht sonst zu.",
+        "Wenn es laut ist, iss später. Lieber verschieben als dagegen essen."],
+   weg:"Laute Lokale, Radio nebenbei, Diskussionen beim Abendessen."},
  "L6": {satz:"Hell. Dein Körper verdaut im Licht.",
    tun:["Am hellen Fenster essen oder draußen.",
         "Hauptmahlzeit zu Mittag, wenn das Licht am stärksten ist.",
@@ -1111,7 +1111,7 @@ ESSEN_ALLTAG.R6=Object.assign({},LICHT.R,{titel:'Nachtesserin'});
 
 const WOHNORTE={'Wien':[48.21,16.37],'Tulln':[48.33,16.06],'St. Pölten':[48.20,15.63],'Linz':[48.31,14.29],'Salzburg':[47.80,13.04],'Innsbruck':[47.27,11.39],'Graz':[47.07,15.44],'Klagenfurt':[46.62,14.31],'Bregenz':[47.50,9.75],'Eisenstadt':[47.85,16.52],'München':[48.14,11.58],'Stuttgart':[48.78,9.18],'Frankfurt':[50.11,8.68],'Köln':[50.94,6.96],'Hamburg':[53.55,9.99],'Berlin':[52.52,13.40],'Zürich':[47.38,8.54],'Bern':[46.95,7.45]};
 const FARBE_NAME={1:'Appetit',2:'Geschmack',3:'Temperatur',4:'Umgebung',5:'Klang',6:'Licht'};
-const OFF={L1:'Appetit aufeinanderfolgend',R1:'Appetit abwechselnd',L2:'Geschmack offen',R2:'Geschmack geschlossen',L3:'Durst heiß',R3:'Durst kalt',L4:'Berührung ruhig',R4:'Berührung nervös',L5:'Klang hoch',R5:'Klang niedrig',L6:'Licht direkt',R6:'Licht indirekt'};
+const OFF={L1:'Appetit aufeinanderfolgend',R1:'Appetit abwechselnd',L2:'Geschmack offen',R2:'Geschmack geschlossen',L3:'Durst heiß',R3:'Durst kalt',L4:'Berührung ruhig',R4:'Berührung nervös',L5:'Klang laut',R5:'Klang leise',L6:'Licht direkt',R6:'Licht indirekt'};
 const KIND={L1:'Du isst gern eins nach dem anderen. Erst die Nudeln, dann die Karotten.',R1:'Du naschst gern von allem ein bisschen, wie bei einem Buffet.',L2:'Du probierst gern Neues, aber nur, wenn du es dir selbst aussuchst.',R2:'Du hast deine Lieblingsessen und bleibst gern dabei.',L3:'Dein Bauch mag es warm, Suppe und Tee.',R3:'Dein Bauch mag es kühl. Du darfst dein Essen ruhig abkühlen lassen.',L4:'Du isst am liebsten in Ruhe, ohne Gewusel rundherum.',R4:'Du magst es, wenn beim Essen viel los ist. Zappeln ist erlaubt.',L5:'Du isst gern, wenn geredet, gelacht oder Musik gespielt wird.',R5:'Du isst am liebsten, wenn es leise ist.',L6:'Dein Bauch mag es hell. Am besten isst du, wenn die Sonne scheint.',R6:'Dein Bauch mag es gemütlich und gedämpft, wie bei Kerzenlicht.'};
 const KEY='iv-tag-nacht-1';
 let S;try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
